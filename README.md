@@ -1,36 +1,26 @@
-# 2026 Mood Calendar
+# Day 2 Project: 2026 Mood Calendar
 
-A light, interactive, and responsive web application that lets you track your daily mood throughout the year 2026 by coloring in date circles.
+Hey there! This is my Day 2 project for learning web development[cite: 5]. I built an interactive year-long mood calendar that lets you track and color-code your daily mood for all of 2026[cite: 5].
 
----
+I wanted to keep this project clean, functional, and visually appealing without using any complex external libraries[cite: 5]. Everything is built using raw HTML, CSS, and Vanilla JavaScript—plus a few FontAwesome icons for the mood selectors[cite: 2, 5]! It's a great project for understanding calendar grid layouts, DOM manipulation, and dynamic state persistence[cite: 3, 5].
 
-## ✨ Features
+## Cool Stuff It Does
 
-* **Interactive Mood Tracker**: Select from 5 distinct mood levels—Very Happy, Happy, Neutral, Sad, and Angry/Stressed.
-* **Full Year 2026 Layout**: Renders all 12 months with accurate calendar day offsets for 2026.
-* **Persistent Storage**: Uses browser `localStorage` to automatically save your mood entries so your progress remains saved upon refreshing or returning to the page.
-* **Toggle Moods**: Click a date circle with a selected mood color to apply it; click again with the same active color to reset the day back to default.
-* **Responsive Grid Layout**: Automatically scales from 3 columns down to 2 columns or a single column for mobile devices.
+* **Interactive Mood Tracker**: Choose from 5 distinct mood levels (Very Happy, Happy, Neutral, Sad, and Angry/Stressed) represented by color-coded icons[cite: 2, 5].
+* **Full 2026 Calendar Grid**: Automatically generates all 12 months with the exact starting day offsets and correct number of days for 2026[cite: 3, 5].
+* **Persistent Local Storage**: Saves your mood history in your browser’s `localStorage` so your progress stays intact even when you refresh or leave the page[cite: 3, 5].
+* **Toggle & Overwrite Days**: Easily color in days with your chosen mood, or click a date circle again with the same active mood to clear it back to default[cite: 3, 5].
+* **Responsive Grid Design**: Smoothly transitions from a full 3-column desktop layout down to single-column viewing on mobile devices[cite: 4, 5].
 
----
+## Files In This Project
 
-## 🎨 Mood Color Palette
+* **index.html** - The semantic HTML structure containing the header, mood selection controls, and main calendar container[cite: 2, 5].
+* **style.css** - Custom CSS utilizing Grid and Flexbox for clean calendar positioning, round day-circle styling, and responsive media queries[cite: 4, 5].
+* **script.js** - Plain JavaScript that builds the calendar dynamically, calculates dates, handles click events, and reads/writes to `localStorage`[cite: 3, 5].
 
-| Mood | Icon | Color Code |
-| :--- | :---: | :--- |
-| **Very Happy** | `fa-laugh-beam` | `#2ec4b6` |
-| **Happy** | `fa-smile` | `#70e000` |
-| **Neutral** | `fa-meh` | `#ffea00` |
-| **Sad** | `fa-frown` | `#ff9100` |
-| **Angry / Stressed** | `fa-angry` | `#ff0054` |
+## Technologies Used
 
----
-
-## 📁 File Structure
-
-```text
-2026-mood-calendar/
-│
-├── index.html     # HTML structure and FontAwesome icon setup
-├── style.css      # Custom styling, grid layout, and responsive media queries
-└── script.js       # Dynamic calendar generation, click handlers, and LocalStorage logic
+* **HTML5** (for semantic markup and page structure)[cite: 2, 5]
+* **CSS3** (for CSS Grid layout, flex alignment, and custom button styling)[cite: 4, 5]
+* **JavaScript ES6** (for date calculations, DOM generation, and `localStorage` persistence)[cite: 3, 5]
+* **FontAwesome 6** (for the mood emoji icons)[cite: 2, 5]
