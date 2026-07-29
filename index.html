@@ -1,38 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mood Calendar</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026 Mood Calendar</title>
+  <link rel="stylesheet" href="style.css">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <header>
-        <h1>Mood Calendar</h1>
-        <p>Select a mood, then click on a day to track how you felt.</p>
-    </header>
+
+  <header>
+    <h1>2026 Mood Calendar</h1>
+    <p class="subtitle">~ color each day depending on what your mood was / is ~</p>
     
-    <!--Mood Selector-->
-    <div class="moodselector">
-        <button class="moodbutton" data-mood="happy">
-            <span class="emoji">😄</span>
+    <div class="mood-selector">
+      <p class="select-label">Select mood:</p>
+      <div class="mood-options">
+        <button class="mood-btn selected" data-color="#2ec4b6" title="Very Happy">
+          <i class="far fa-laugh-beam"></i>
         </button>
-        <button class="moodbutton" data-mood="good">
-            <span class="emoji">😊</span>
+        <button class="mood-btn" data-color="#70e000" title="Happy">
+          <i class="far fa-smile"></i>
         </button>
-        <button class="moodbutton" data-mood="neutral">
-            <span class="emoji">😐</span>
+        <button class="mood-btn" data-color="#ffea00" title="Neutral">
+          <i class="far fa-meh"></i>
         </button>
-        <button class="moodbutton" data-mood="sad">
-            <span class="emoji">😔</span>
+        <button class="mood-btn" data-color="#ff9100" title="Sad">
+          <i class="far fa-frown"></i>
         </button>
-        <button class="moodbutton" data-mood="angry">
-            <span class="emoji">😢</span>
+        <button class="mood-btn" data-color="#ff0054" title="Angry/Stressed">
+          <i class="far fa-angry"></i>
         </button>
+      </div>
+      <p class="instruction">then click on the circles below</p>
     </div>
+  </header>
 
-    <div id="calendar" class="calendarcntainer"></div>
-    <script src="script.js"></script>
+  <main class="calendar-grid" id="calendarGrid"></main>
 
+  <script src="script.js"></script>
 </body>
 </html>

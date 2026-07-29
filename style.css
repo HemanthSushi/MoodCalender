@@ -1,0 +1,163 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  color: #333333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 15px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 1.05rem;
+  color: #555555;
+  margin-bottom: 25px;
+}
+
+.mood-selector {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.select-label {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.mood-options {
+  display: flex;
+  gap: 15px;
+}
+
+.mood-btn {
+  background: none;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 4px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Custom Icon Colors matching image */
+.mood-btn[data-color="#2ec4b6"] { color: #2ec4b6; }
+.mood-btn[data-color="#70e000"] { color: #70e000; }
+.mood-btn[data-color="#ffea00"] { color: #d4c400; }
+.mood-btn[data-color="#ff9100"] { color: #ff9100; }
+.mood-btn[data-color="#ff0054"] { color: #ff0054; }
+
+.mood-btn:hover {
+  transform: scale(1.15);
+}
+
+.mood-btn.selected {
+  border-color: #333333;
+  transform: scale(1.1);
+}
+
+.instruction {
+  font-size: 1rem;
+  color: #666666;
+}
+
+/* Calendar Layout Grid */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px 30px;
+  max-width: 1100px;
+  width: 100%;
+}
+
+.month-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.month-name {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.days-header {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  width: 100%;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #555555;
+  margin-bottom: 8px;
+}
+
+.days-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  width: 100%;
+  justify-items: center;
+}
+
+/* Circle day styles matching image */
+.day-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #8e8e8e;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.day-circle:hover {
+  transform: scale(1.15);
+  opacity: 0.9;
+}
+
+.day-circle.empty {
+  visibility: hidden;
+  cursor: default;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 900px) {
+  .calendar-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .calendar-grid {
+    grid-template-columns: 1fr;
+  }
+}
